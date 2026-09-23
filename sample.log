@@ -1,0 +1,500 @@
+2026-09-21 17:55:01 WARNING  Deprecated API called
+2026-09-21 17:55:54 ERROR    Failed to connect to database
+2026-09-21 17:56:54 WARNING  Slow query detected: 38ms
+2026-09-21 17:57:11 INFO     Request completed in 258ms
+2026-09-21 17:57:25 WARNING  Disk usage at 76%
+2026-09-21 17:58:44 ERROR    Timeout while fetching 46
+2026-09-21 18:00:13 INFO     Scheduled task started
+2026-09-21 18:01:09 INFO     User 348 logged in
+2026-09-21 18:02:46 DEBUG    Cache miss for key 978
+2026-09-21 18:03:45 INFO     User 79 logged in
+2026-09-21 18:05:01 CRITICAL Out of memory
+2026-09-21 18:05:11 DEBUG    Cache miss for key 750
+2026-09-21 18:06:23 DEBUG    Cache miss for key 798
+2026-09-21 18:08:05 INFO     Scheduled task started
+2026-09-21 18:09:03 DEBUG    Cache miss for key 11
+2026-09-21 18:10:07 WARNING  Disk usage at 710%
+2026-09-21 18:11:55 WARNING  Deprecated API called
+2026-09-21 18:13:42 WARNING  Disk usage at 357%
+2026-09-21 18:13:51 INFO     User 532 logged in
+2026-09-21 18:13:56 WARNING  Deprecated API called
+2026-09-21 18:14:27 INFO     Scheduled task started
+2026-09-21 18:15:34 INFO     User 781 logged in
+2026-09-21 18:16:35 DEBUG    Cache miss for key 859
+2026-09-21 18:18:13 ERROR    Timeout while fetching 805
+2026-09-21 18:19:21 WARNING  Deprecated API called
+2026-09-21 18:20:51 DEBUG    Entering function process_data
+2026-09-21 18:20:52 DEBUG    Cache miss for key 297
+2026-09-21 18:21:01 INFO     Scheduled task started
+2026-09-21 18:22:48 INFO     Scheduled task started
+2026-09-21 18:23:34 WARNING  Slow query detected: 823ms
+2026-09-21 18:23:35 ERROR    Timeout while fetching 921
+2026-09-21 18:24:56 INFO     Request completed in 540ms
+2026-09-21 18:25:06 ERROR    File not found: 297
+2026-09-21 18:25:54 INFO     Request completed in 277ms
+2026-09-21 18:26:03 CRITICAL Service unresponsive
+2026-09-21 18:27:52 WARNING  Disk usage at 596%
+2026-09-21 18:29:13 WARNING  Deprecated API called
+2026-09-21 18:30:30 INFO     Scheduled task started
+2026-09-21 18:31:18 INFO     User 486 logged in
+2026-09-21 18:32:46 WARNING  Disk usage at 584%
+2026-09-21 18:34:29 INFO     Request completed in 925ms
+2026-09-21 18:35:32 INFO     Request completed in 227ms
+2026-09-21 18:36:53 INFO     User 84 logged in
+2026-09-21 18:36:56 WARNING  Slow query detected: 771ms
+2026-09-21 18:38:55 WARNING  Slow query detected: 902ms
+2026-09-21 18:40:51 INFO     Scheduled task started
+2026-09-21 18:42:38 INFO     User 772 logged in
+2026-09-21 18:44:18 INFO     Request completed in 796ms
+2026-09-21 18:45:02 ERROR    Timeout while fetching 985
+2026-09-21 18:45:21 DEBUG    Entering function process_data
+2026-09-21 18:46:36 WARNING  Deprecated API called
+2026-09-21 18:48:34 DEBUG    Cache miss for key 427
+2026-09-21 18:50:00 DEBUG    Entering function process_data
+2026-09-21 18:50:48 INFO     Request completed in 725ms
+2026-09-21 18:50:53 CRITICAL Database connection pool exhausted
+2026-09-21 18:52:40 INFO     Scheduled task started
+2026-09-21 18:54:15 INFO     User 821 logged in
+2026-09-21 18:55:36 INFO     Request completed in 289ms
+2026-09-21 18:56:35 INFO     Scheduled task started
+2026-09-21 18:56:54 DEBUG    Cache miss for key 587
+2026-09-21 18:58:30 INFO     Scheduled task started
+2026-09-21 19:00:20 WARNING  Deprecated API called
+2026-09-21 19:02:16 INFO     Scheduled task started
+2026-09-21 19:04:10 ERROR    File not found: 465
+2026-09-21 19:04:40 INFO     Request completed in 907ms
+2026-09-21 19:05:18 INFO     Scheduled task started
+2026-09-21 19:06:40 ERROR    File not found: 386
+2026-09-21 19:06:59 INFO     User 53 logged in
+2026-09-21 19:07:40 DEBUG    Entering function process_data
+2026-09-21 19:08:49 WARNING  Disk usage at 980%
+2026-09-21 19:08:57 WARNING  Deprecated API called
+2026-09-21 19:10:23 INFO     Request completed in 543ms
+2026-09-21 19:11:57 WARNING  Slow query detected: 84ms
+2026-09-21 19:13:54 INFO     User 761 logged in
+2026-09-21 19:14:54 INFO     User 55 logged in
+2026-09-21 19:14:56 CRITICAL Database connection pool exhausted
+2026-09-21 19:16:39 WARNING  Deprecated API called
+2026-09-21 19:17:12 INFO     User 414 logged in
+2026-09-21 19:17:49 CRITICAL Service unresponsive
+2026-09-21 19:18:39 INFO     User 662 logged in
+2026-09-21 19:19:22 INFO     User 318 logged in
+2026-09-21 19:19:36 INFO     Scheduled task started
+2026-09-21 19:20:14 INFO     Scheduled task started
+2026-09-21 19:21:54 INFO     Request completed in 192ms
+2026-09-21 19:22:26 ERROR    File not found: 291
+2026-09-21 19:22:52 ERROR    Failed to connect to database
+2026-09-21 19:23:48 INFO     User 707 logged in
+2026-09-21 19:24:35 WARNING  Disk usage at 675%
+2026-09-21 19:25:41 INFO     User 88 logged in
+2026-09-21 19:26:48 INFO     Request completed in 956ms
+2026-09-21 19:28:39 ERROR    File not found: 462
+2026-09-21 19:29:02 ERROR    Failed to connect to database
+2026-09-21 19:29:39 ERROR    Timeout while fetching 867
+2026-09-21 19:31:26 INFO     Scheduled task started
+2026-09-21 19:32:16 WARNING  Disk usage at 697%
+2026-09-21 19:34:00 WARNING  Deprecated API called
+2026-09-21 19:35:41 DEBUG    Cache miss for key 738
+2026-09-21 19:35:44 ERROR    Timeout while fetching 759
+2026-09-21 19:37:44 DEBUG    Cache miss for key 66
+2026-09-21 19:37:56 INFO     User 192 logged in
+2026-09-21 19:39:52 DEBUG    Cache miss for key 270
+2026-09-21 19:40:59 INFO     Request completed in 981ms
+2026-09-21 19:42:20 DEBUG    Entering function process_data
+2026-09-21 19:43:25 INFO     Scheduled task started
+2026-09-21 19:43:30 INFO     Scheduled task started
+2026-09-21 19:45:18 INFO     User 768 logged in
+2026-09-21 19:45:39 WARNING  Disk usage at 998%
+2026-09-21 19:47:35 INFO     Request completed in 36ms
+2026-09-21 19:49:20 INFO     User 517 logged in
+2026-09-21 19:50:34 INFO     User 754 logged in
+2026-09-21 19:52:02 WARNING  Deprecated API called
+2026-09-21 19:52:45 INFO     Request completed in 377ms
+2026-09-21 19:53:05 ERROR    Timeout while fetching 49
+2026-09-21 19:54:11 INFO     Request completed in 147ms
+2026-09-21 19:55:47 INFO     Scheduled task started
+2026-09-21 19:56:50 WARNING  Disk usage at 680%
+2026-09-21 19:57:45 INFO     User 531 logged in
+2026-09-21 19:58:59 WARNING  Disk usage at 620%
+2026-09-21 19:59:17 ERROR    File not found: 436
+2026-09-21 19:59:42 INFO     User 119 logged in
+2026-09-21 20:01:39 ERROR    Timeout while fetching 230
+2026-09-21 20:03:19 INFO     Scheduled task started
+2026-09-21 20:03:41 INFO     Request completed in 370ms
+2026-09-21 20:03:48 INFO     Request completed in 487ms
+2026-09-21 20:04:48 INFO     Request completed in 509ms
+2026-09-21 20:04:50 INFO     Scheduled task started
+2026-09-21 20:05:48 ERROR    Failed to connect to database
+2026-09-21 20:06:40 WARNING  Deprecated API called
+2026-09-21 20:08:40 WARNING  Disk usage at 327%
+2026-09-21 20:09:57 INFO     User 162 logged in
+2026-09-21 20:11:29 INFO     User 568 logged in
+2026-09-21 20:13:20 INFO     Request completed in 582ms
+2026-09-21 20:14:52 INFO     Scheduled task started
+2026-09-21 20:16:44 INFO     Request completed in 301ms
+2026-09-21 20:18:03 ERROR    Timeout while fetching 304
+2026-09-21 20:20:00 INFO     Scheduled task started
+2026-09-21 20:20:56 DEBUG    Cache miss for key 755
+2026-09-21 20:21:24 DEBUG    Cache miss for key 864
+2026-09-21 20:22:25 ERROR    Timeout while fetching 229
+2026-09-21 20:23:44 INFO     Scheduled task started
+2026-09-21 20:24:35 WARNING  Deprecated API called
+2026-09-21 20:25:17 WARNING  Disk usage at 792%
+2026-09-21 20:25:37 INFO     User 392 logged in
+2026-09-21 20:25:52 ERROR    Timeout while fetching 455
+2026-09-21 20:26:59 WARNING  Slow query detected: 653ms
+2026-09-21 20:28:57 WARNING  Slow query detected: 621ms
+2026-09-21 20:29:41 INFO     User 237 logged in
+2026-09-21 20:31:13 WARNING  Slow query detected: 669ms
+2026-09-21 20:31:37 INFO     Scheduled task started
+2026-09-21 20:31:48 INFO     Request completed in 912ms
+2026-09-21 20:33:34 WARNING  Slow query detected: 367ms
+2026-09-21 20:35:28 INFO     User 158 logged in
+2026-09-21 20:36:16 INFO     Request completed in 185ms
+2026-09-21 20:36:26 INFO     Scheduled task started
+2026-09-21 20:37:48 INFO     Request completed in 639ms
+2026-09-21 20:39:27 INFO     Request completed in 640ms
+2026-09-21 20:39:38 WARNING  Slow query detected: 684ms
+2026-09-21 20:41:38 INFO     User 544 logged in
+2026-09-21 20:41:53 INFO     Scheduled task started
+2026-09-21 20:43:10 INFO     Scheduled task started
+2026-09-21 20:44:10 WARNING  Slow query detected: 334ms
+2026-09-21 20:45:34 INFO     User 826 logged in
+2026-09-21 20:47:00 INFO     Request completed in 479ms
+2026-09-21 20:47:28 WARNING  Slow query detected: 834ms
+2026-09-21 20:47:49 INFO     Scheduled task started
+2026-09-21 20:48:05 INFO     Request completed in 804ms
+2026-09-21 20:49:07 ERROR    File not found: 899
+2026-09-21 20:50:32 ERROR    Timeout while fetching 699
+2026-09-21 20:52:29 DEBUG    Cache miss for key 364
+2026-09-21 20:53:16 INFO     Scheduled task started
+2026-09-21 20:54:36 INFO     Scheduled task started
+2026-09-21 20:55:13 INFO     User 710 logged in
+2026-09-21 20:56:18 INFO     Scheduled task started
+2026-09-21 20:56:34 INFO     User 219 logged in
+2026-09-21 20:57:44 INFO     Request completed in 929ms
+2026-09-21 20:57:56 ERROR    Failed to connect to database
+2026-09-21 20:59:37 INFO     Request completed in 106ms
+2026-09-21 21:01:30 WARNING  Disk usage at 194%
+2026-09-21 21:01:34 INFO     Request completed in 111ms
+2026-09-21 21:02:00 WARNING  Slow query detected: 554ms
+2026-09-21 21:02:22 CRITICAL Out of memory
+2026-09-21 21:02:59 DEBUG    Entering function process_data
+2026-09-21 21:04:17 DEBUG    Cache miss for key 566
+2026-09-21 21:04:59 INFO     Request completed in 958ms
+2026-09-21 21:05:13 ERROR    Timeout while fetching 873
+2026-09-21 21:05:46 INFO     User 440 logged in
+2026-09-21 21:07:06 ERROR    Timeout while fetching 921
+2026-09-21 21:07:17 WARNING  Deprecated API called
+2026-09-21 21:08:56 ERROR    File not found: 238
+2026-09-21 21:09:03 WARNING  Disk usage at 369%
+2026-09-21 21:09:06 INFO     Request completed in 534ms
+2026-09-21 21:09:25 INFO     Scheduled task started
+2026-09-21 21:11:02 INFO     Scheduled task started
+2026-09-21 21:11:15 INFO     Scheduled task started
+2026-09-21 21:11:19 WARNING  Slow query detected: 959ms
+2026-09-21 21:12:05 ERROR    Timeout while fetching 292
+2026-09-21 21:12:54 WARNING  Deprecated API called
+2026-09-21 21:14:54 DEBUG    Entering function process_data
+2026-09-21 21:16:43 DEBUG    Entering function process_data
+2026-09-21 21:18:08 DEBUG    Cache miss for key 899
+2026-09-21 21:18:52 DEBUG    Entering function process_data
+2026-09-21 21:20:45 INFO     Request completed in 864ms
+2026-09-21 21:21:00 ERROR    Failed to connect to database
+2026-09-21 21:22:42 WARNING  Deprecated API called
+2026-09-21 21:23:34 INFO     User 587 logged in
+2026-09-21 21:24:18 INFO     Request completed in 735ms
+2026-09-21 21:25:49 DEBUG    Entering function process_data
+2026-09-21 21:27:38 INFO     Scheduled task started
+2026-09-21 21:28:17 CRITICAL Out of memory
+2026-09-21 21:29:23 INFO     Scheduled task started
+2026-09-21 21:30:51 INFO     Request completed in 259ms
+2026-09-21 21:31:34 ERROR    Timeout while fetching 256
+2026-09-21 21:33:04 ERROR    Timeout while fetching 981
+2026-09-21 21:33:11 INFO     Scheduled task started
+2026-09-21 21:33:47 INFO     Request completed in 749ms
+2026-09-21 21:34:22 WARNING  Deprecated API called
+2026-09-21 21:34:33 INFO     Request completed in 95ms
+2026-09-21 21:35:26 WARNING  Deprecated API called
+2026-09-21 21:36:54 INFO     User 226 logged in
+2026-09-21 21:37:11 DEBUG    Entering function process_data
+2026-09-21 21:38:23 INFO     Scheduled task started
+2026-09-21 21:40:06 INFO     Request completed in 644ms
+2026-09-21 21:40:31 INFO     Request completed in 182ms
+2026-09-21 21:41:14 INFO     Scheduled task started
+2026-09-21 21:41:35 INFO     Scheduled task started
+2026-09-21 21:41:57 WARNING  Deprecated API called
+2026-09-21 21:42:24 INFO     Request completed in 767ms
+2026-09-21 21:44:05 ERROR    Failed to connect to database
+2026-09-21 21:45:38 ERROR    File not found: 867
+2026-09-21 21:45:39 CRITICAL Out of memory
+2026-09-21 21:47:34 INFO     User 550 logged in
+2026-09-21 21:49:07 WARNING  Slow query detected: 443ms
+2026-09-21 21:50:56 INFO     Scheduled task started
+2026-09-21 21:51:51 INFO     User 569 logged in
+2026-09-21 21:52:46 INFO     User 992 logged in
+2026-09-21 21:53:39 INFO     User 721 logged in
+2026-09-21 21:55:09 ERROR    Timeout while fetching 306
+2026-09-21 21:55:52 INFO     User 53 logged in
+2026-09-21 21:57:04 WARNING  Disk usage at 499%
+2026-09-21 21:58:32 INFO     Request completed in 748ms
+2026-09-21 21:59:13 INFO     User 478 logged in
+2026-09-21 22:00:55 WARNING  Disk usage at 86%
+2026-09-21 22:01:57 DEBUG    Entering function process_data
+2026-09-21 22:02:30 WARNING  Deprecated API called
+2026-09-21 22:04:17 ERROR    File not found: 917
+2026-09-21 22:05:44 INFO     Request completed in 755ms
+2026-09-21 22:07:24 INFO     Request completed in 225ms
+2026-09-21 22:08:18 ERROR    Failed to connect to database
+2026-09-21 22:10:07 WARNING  Deprecated API called
+2026-09-21 22:11:54 WARNING  Deprecated API called
+2026-09-21 22:12:43 WARNING  Deprecated API called
+2026-09-21 22:14:02 INFO     User 759 logged in
+2026-09-21 22:14:37 ERROR    File not found: 256
+2026-09-21 22:15:29 ERROR    Failed to connect to database
+2026-09-21 22:15:31 CRITICAL Database connection pool exhausted
+2026-09-21 22:16:27 DEBUG    Entering function process_data
+2026-09-21 22:17:11 CRITICAL Database connection pool exhausted
+2026-09-21 22:19:11 INFO     Scheduled task started
+2026-09-21 22:19:58 WARNING  Disk usage at 836%
+2026-09-21 22:21:40 INFO     Scheduled task started
+2026-09-21 22:22:18 INFO     Scheduled task started
+2026-09-21 22:22:21 WARNING  Disk usage at 80%
+2026-09-21 22:23:06 INFO     Request completed in 445ms
+2026-09-21 22:23:41 ERROR    Timeout while fetching 664
+2026-09-21 22:25:08 WARNING  Slow query detected: 644ms
+2026-09-21 22:25:39 INFO     Scheduled task started
+2026-09-21 22:26:01 ERROR    Failed to connect to database
+2026-09-21 22:27:34 INFO     Scheduled task started
+2026-09-21 22:29:27 WARNING  Disk usage at 187%
+2026-09-21 22:31:05 INFO     Request completed in 482ms
+2026-09-21 22:31:51 INFO     User 497 logged in
+2026-09-21 22:33:26 INFO     Request completed in 53ms
+2026-09-21 22:33:49 CRITICAL Database connection pool exhausted
+2026-09-21 22:34:18 INFO     Request completed in 474ms
+2026-09-21 22:36:16 INFO     User 739 logged in
+2026-09-21 22:36:25 WARNING  Deprecated API called
+2026-09-21 22:37:17 WARNING  Slow query detected: 843ms
+2026-09-21 22:37:48 ERROR    Failed to connect to database
+2026-09-21 22:39:09 WARNING  Deprecated API called
+2026-09-21 22:40:04 ERROR    Timeout while fetching 449
+2026-09-21 22:41:38 WARNING  Deprecated API called
+2026-09-21 22:41:51 DEBUG    Entering function process_data
+2026-09-21 22:43:26 INFO     Request completed in 394ms
+2026-09-21 22:45:23 INFO     Request completed in 575ms
+2026-09-21 22:46:50 INFO     User 471 logged in
+2026-09-21 22:47:56 INFO     User 260 logged in
+2026-09-21 22:48:02 INFO     Scheduled task started
+2026-09-21 22:49:48 CRITICAL Service unresponsive
+2026-09-21 22:50:17 ERROR    Timeout while fetching 895
+2026-09-21 22:51:22 INFO     User 974 logged in
+2026-09-21 22:52:28 ERROR    File not found: 694
+2026-09-21 22:52:46 INFO     User 629 logged in
+2026-09-21 22:53:28 WARNING  Disk usage at 196%
+2026-09-21 22:55:22 WARNING  Slow query detected: 30ms
+2026-09-21 22:55:32 CRITICAL Out of memory
+2026-09-21 22:57:24 ERROR    Timeout while fetching 951
+2026-09-21 22:58:54 INFO     Request completed in 480ms
+2026-09-21 22:59:16 INFO     Request completed in 733ms
+2026-09-21 22:59:36 DEBUG    Cache miss for key 859
+2026-09-21 23:00:34 INFO     Scheduled task started
+2026-09-21 23:01:40 INFO     Request completed in 490ms
+2026-09-21 23:02:05 INFO     User 822 logged in
+2026-09-21 23:03:10 INFO     Scheduled task started
+2026-09-21 23:03:33 INFO     Scheduled task started
+2026-09-21 23:03:36 DEBUG    Entering function process_data
+2026-09-21 23:03:50 INFO     Request completed in 867ms
+2026-09-21 23:04:49 WARNING  Disk usage at 450%
+2026-09-21 23:06:37 CRITICAL Service unresponsive
+2026-09-21 23:07:48 ERROR    Timeout while fetching 22
+2026-09-21 23:08:15 CRITICAL Out of memory
+2026-09-21 23:09:49 WARNING  Slow query detected: 338ms
+2026-09-21 23:11:15 INFO     User 195 logged in
+2026-09-21 23:12:17 WARNING  Slow query detected: 666ms
+2026-09-21 23:13:12 INFO     Request completed in 381ms
+2026-09-21 23:13:32 INFO     User 145 logged in
+2026-09-21 23:15:18 ERROR    Timeout while fetching 623
+2026-09-21 23:16:05 ERROR    Timeout while fetching 111
+2026-09-21 23:16:56 CRITICAL Out of memory
+2026-09-21 23:18:02 ERROR    Timeout while fetching 900
+2026-09-21 23:19:05 WARNING  Disk usage at 434%
+2026-09-21 23:19:21 INFO     Request completed in 91ms
+2026-09-21 23:19:29 ERROR    Failed to connect to database
+2026-09-21 23:20:08 WARNING  Slow query detected: 574ms
+2026-09-21 23:21:29 INFO     User 784 logged in
+2026-09-21 23:21:48 INFO     Request completed in 772ms
+2026-09-21 23:23:27 INFO     Scheduled task started
+2026-09-21 23:24:29 WARNING  Disk usage at 649%
+2026-09-21 23:25:38 WARNING  Slow query detected: 238ms
+2026-09-21 23:27:15 INFO     User 13 logged in
+2026-09-21 23:27:42 DEBUG    Cache miss for key 791
+2026-09-21 23:28:22 ERROR    Timeout while fetching 916
+2026-09-21 23:29:56 INFO     User 742 logged in
+2026-09-21 23:31:50 ERROR    Timeout while fetching 6
+2026-09-21 23:32:10 INFO     Scheduled task started
+2026-09-21 23:32:25 CRITICAL Service unresponsive
+2026-09-21 23:32:46 ERROR    Failed to connect to database
+2026-09-21 23:33:25 WARNING  Slow query detected: 207ms
+2026-09-21 23:34:21 INFO     User 66 logged in
+2026-09-21 23:35:09 ERROR    Failed to connect to database
+2026-09-21 23:36:43 WARNING  Deprecated API called
+2026-09-21 23:37:23 DEBUG    Entering function process_data
+2026-09-21 23:38:51 INFO     Scheduled task started
+2026-09-21 23:39:29 WARNING  Deprecated API called
+2026-09-21 23:41:23 INFO     Request completed in 985ms
+2026-09-21 23:41:39 INFO     Scheduled task started
+2026-09-21 23:42:22 INFO     Scheduled task started
+2026-09-21 23:43:21 DEBUG    Cache miss for key 838
+2026-09-21 23:44:27 INFO     Request completed in 657ms
+2026-09-21 23:44:55 WARNING  Disk usage at 387%
+2026-09-21 23:46:36 INFO     Request completed in 151ms
+2026-09-21 23:46:39 ERROR    Failed to connect to database
+2026-09-21 23:47:00 INFO     Scheduled task started
+2026-09-21 23:48:22 INFO     User 198 logged in
+2026-09-21 23:49:27 INFO     Request completed in 403ms
+2026-09-21 23:50:06 INFO     Scheduled task started
+2026-09-21 23:51:39 INFO     User 557 logged in
+2026-09-21 23:52:54 CRITICAL Service unresponsive
+2026-09-21 23:54:48 WARNING  Disk usage at 303%
+2026-09-21 23:55:28 CRITICAL Out of memory
+2026-09-21 23:57:09 WARNING  Slow query detected: 375ms
+2026-09-21 23:58:46 ERROR    Timeout while fetching 194
+2026-09-22 00:00:23 INFO     Request completed in 566ms
+2026-09-22 00:01:27 INFO     Scheduled task started
+2026-09-22 00:02:58 INFO     User 718 logged in
+2026-09-22 00:03:52 WARNING  Disk usage at 469%
+2026-09-22 00:05:33 WARNING  Disk usage at 511%
+2026-09-22 00:06:53 WARNING  Deprecated API called
+2026-09-22 00:08:04 WARNING  Deprecated API called
+2026-09-22 00:09:12 INFO     Request completed in 942ms
+2026-09-22 00:09:48 INFO     User 442 logged in
+2026-09-22 00:11:06 INFO     Request completed in 251ms
+2026-09-22 00:11:22 INFO     User 219 logged in
+2026-09-22 00:11:24 INFO     Scheduled task started
+2026-09-22 00:12:14 WARNING  Disk usage at 345%
+2026-09-22 00:13:50 INFO     Request completed in 465ms
+2026-09-22 00:14:20 ERROR    Timeout while fetching 166
+2026-09-22 00:15:55 DEBUG    Entering function process_data
+2026-09-22 00:17:08 INFO     Scheduled task started
+2026-09-22 00:17:31 ERROR    Failed to connect to database
+2026-09-22 00:18:48 INFO     User 918 logged in
+2026-09-22 00:18:59 DEBUG    Cache miss for key 419
+2026-09-22 00:20:16 INFO     User 703 logged in
+2026-09-22 00:20:18 INFO     Scheduled task started
+2026-09-22 00:21:19 WARNING  Slow query detected: 344ms
+2026-09-22 00:23:10 DEBUG    Cache miss for key 518
+2026-09-22 00:24:54 INFO     User 759 logged in
+2026-09-22 00:25:27 INFO     Request completed in 59ms
+2026-09-22 00:27:20 ERROR    Timeout while fetching 377
+2026-09-22 00:27:42 INFO     Request completed in 712ms
+2026-09-22 00:28:18 INFO     Request completed in 448ms
+2026-09-22 00:30:02 INFO     Scheduled task started
+2026-09-22 00:31:30 WARNING  Disk usage at 900%
+2026-09-22 00:33:16 WARNING  Disk usage at 301%
+2026-09-22 00:34:49 INFO     Request completed in 506ms
+2026-09-22 00:36:30 INFO     User 40 logged in
+2026-09-22 00:36:51 DEBUG    Cache miss for key 861
+2026-09-22 00:38:22 INFO     Request completed in 504ms
+2026-09-22 00:39:46 CRITICAL Out of memory
+2026-09-22 00:40:31 INFO     User 353 logged in
+2026-09-22 00:40:56 INFO     Scheduled task started
+2026-09-22 00:41:58 INFO     User 95 logged in
+2026-09-22 00:43:49 CRITICAL Out of memory
+2026-09-22 00:44:27 ERROR    Failed to connect to database
+2026-09-22 00:45:18 INFO     Request completed in 397ms
+2026-09-22 00:46:52 DEBUG    Entering function process_data
+2026-09-22 00:47:48 DEBUG    Cache miss for key 631
+2026-09-22 00:48:39 INFO     User 926 logged in
+2026-09-22 00:49:11 INFO     Scheduled task started
+2026-09-22 00:49:44 WARNING  Slow query detected: 411ms
+2026-09-22 00:51:33 INFO     Request completed in 629ms
+2026-09-22 00:51:56 INFO     Request completed in 883ms
+2026-09-22 00:52:43 ERROR    Timeout while fetching 624
+2026-09-22 00:53:37 DEBUG    Entering function process_data
+2026-09-22 00:55:28 INFO     User 932 logged in
+2026-09-22 00:56:38 INFO     Scheduled task started
+2026-09-22 00:58:28 INFO     User 44 logged in
+2026-09-22 00:59:04 INFO     User 265 logged in
+2026-09-22 01:00:51 INFO     Request completed in 813ms
+2026-09-22 01:02:07 INFO     User 228 logged in
+2026-09-22 01:03:05 INFO     User 862 logged in
+2026-09-22 01:04:38 INFO     Scheduled task started
+2026-09-22 01:05:30 INFO     User 58 logged in
+2026-09-22 01:07:19 INFO     Scheduled task started
+2026-09-22 01:07:58 ERROR    File not found: 866
+2026-09-22 01:09:39 INFO     Scheduled task started
+2026-09-22 01:11:30 WARNING  Deprecated API called
+2026-09-22 01:11:53 DEBUG    Entering function process_data
+2026-09-22 01:12:40 ERROR    File not found: 902
+2026-09-22 01:13:41 INFO     Scheduled task started
+2026-09-22 01:14:02 INFO     Scheduled task started
+2026-09-22 01:14:12 DEBUG    Entering function process_data
+2026-09-22 01:15:52 ERROR    File not found: 346
+2026-09-22 01:16:12 INFO     User 839 logged in
+2026-09-22 01:17:03 ERROR    Timeout while fetching 674
+2026-09-22 01:17:51 INFO     Scheduled task started
+2026-09-22 01:19:13 WARNING  Slow query detected: 428ms
+2026-09-22 01:20:05 ERROR    Failed to connect to database
+2026-09-22 01:20:13 INFO     User 430 logged in
+2026-09-22 01:21:59 INFO     Scheduled task started
+2026-09-22 01:23:09 ERROR    Failed to connect to database
+2026-09-22 01:23:18 INFO     Request completed in 21ms
+2026-09-22 01:23:58 INFO     User 657 logged in
+2026-09-22 01:24:20 CRITICAL Service unresponsive
+2026-09-22 01:26:05 ERROR    Failed to connect to database
+2026-09-22 01:26:31 ERROR    Timeout while fetching 635
+2026-09-22 01:26:33 INFO     Request completed in 156ms
+2026-09-22 01:27:44 INFO     User 315 logged in
+2026-09-22 01:29:06 INFO     User 615 logged in
+2026-09-22 01:29:55 WARNING  Deprecated API called
+2026-09-22 01:30:02 DEBUG    Entering function process_data
+2026-09-22 01:31:36 ERROR    File not found: 959
+2026-09-22 01:32:44 ERROR    Timeout while fetching 378
+2026-09-22 01:34:22 DEBUG    Entering function process_data
+2026-09-22 01:35:41 WARNING  Disk usage at 189%
+2026-09-22 01:36:21 INFO     Request completed in 627ms
+2026-09-22 01:37:41 INFO     Scheduled task started
+2026-09-22 01:39:38 WARNING  Disk usage at 355%
+2026-09-22 01:39:48 INFO     Request completed in 676ms
+2026-09-22 01:40:04 INFO     User 583 logged in
+2026-09-22 01:41:34 WARNING  Slow query detected: 862ms
+2026-09-22 01:43:07 INFO     Scheduled task started
+2026-09-22 01:43:22 DEBUG    Cache miss for key 68
+2026-09-22 01:43:51 WARNING  Slow query detected: 820ms
+2026-09-22 01:45:03 INFO     Scheduled task started
+2026-09-22 01:47:02 WARNING  Deprecated API called
+2026-09-22 01:47:46 INFO     Request completed in 503ms
+2026-09-22 01:49:22 ERROR    Failed to connect to database
+2026-09-22 01:50:12 INFO     User 897 logged in
+2026-09-22 01:51:34 CRITICAL Service unresponsive
+2026-09-22 01:52:20 INFO     Request completed in 218ms
+2026-09-22 01:52:53 DEBUG    Entering function process_data
+2026-09-22 01:54:27 ERROR    File not found: 623
+2026-09-22 01:55:42 INFO     Request completed in 156ms
+2026-09-22 01:55:57 INFO     Scheduled task started
+2026-09-22 01:56:21 DEBUG    Cache miss for key 136
+2026-09-22 01:58:04 INFO     Scheduled task started
+2026-09-22 01:58:58 INFO     Scheduled task started
+2026-09-22 01:59:51 WARNING  Deprecated API called
+2026-09-22 02:01:44 WARNING  Disk usage at 678%
+2026-09-22 02:03:08 WARNING  Slow query detected: 337ms
+2026-09-22 02:04:23 CRITICAL Service unresponsive
+2026-09-22 02:06:12 INFO     User 135 logged in
+2026-09-22 02:07:47 DEBUG    Entering function process_data
+2026-09-22 02:08:22 WARNING  Deprecated API called
+2026-09-22 02:08:55 CRITICAL Out of memory
+2026-09-22 02:10:15 INFO     User 126 logged in
+2026-09-22 02:11:59 DEBUG    Cache miss for key 469
+2026-09-22 02:13:47 INFO     Scheduled task started
+2026-09-22 02:15:14 INFO     User 686 logged in
+2026-09-22 02:16:09 INFO     Scheduled task started
+2026-09-22 02:17:05 WARNING  Slow query detected: 724ms
+2026-09-22 02:17:06 INFO     Scheduled task started
+2026-09-22 02:17:29 INFO     User 843 logged in
+2026-09-22 02:18:02 CRITICAL Out of memory
+2026-09-22 02:18:49 INFO     Request completed in 887ms
+2026-09-22 02:19:43 CRITICAL Database connection pool exhausted
+2026-09-22 02:20:12 INFO     Scheduled task started
+2026-09-22 02:20:53 WARNING  Disk usage at 383%
+2026-09-22 02:21:28 WARNING  Slow query detected: 227ms
+2026-09-22 02:23:03 WARNING  Disk usage at 330%
