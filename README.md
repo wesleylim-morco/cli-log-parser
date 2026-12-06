@@ -93,7 +93,14 @@ Your numbers will be different, because the sample log is random.
 
 If the file doesn't exist, is a folder, or isn't a text file, the tool prints a short error message and exits with code `1`.
 
+## Running tests
+
+```bash
+python3 -m unittest -v
+```
+
 ## Project files
 
 - `log_parser.py`: the command-line tool
 - `generate_sample_logs.py`: creates `sample.log` for testing
+- `test_log_parser.py`: unit tests for the parser and filters
