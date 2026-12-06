@@ -3,14 +3,34 @@ import re
 import sys
 from collections import Counter
 
-def main(): 
+LOG_PATTERN = r"(\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}) ([A-Z]+)\s+(.*)"
+
+
+def parse_line(line):
+    # Split one log line into (timestamp, level, message).
+    # Returns None if the line doesn't match the log format.
+    match = re.match(LOG_PATTERN, line.strip())
+    if not match:
+        return None
+    return match.group(1), match.group(2), match.group(3)
+
+
+def passes_filters(level, message, level_filter=None, search=None):
+    #"Return True if a log entry should be shown, False if it should be skipped
+    if level_filter and level != level_filter:
+        return False
+    if search and search.lower() not in message.lower():
+        return False
+    return True
+
+
+def main():
     parser = argparse.ArgumentParser(
         description = "Parse and analyze log files from the command line."
     )
     parser.add_argument(
         "logfile",
-        help = "Path to the log file to parse." 
-
+        help = "Path to the log file to parse."
     )
     parser.add_argument(
         "--level",
@@ -22,27 +42,22 @@ def main():
         "--search",
         help = "Only show lines whose message contains this text."
     )
-
     parser.add_argument(
         "--stats",
         action = "store_true",
         help = "Show a summary of how many lines there are per level."
     )
-
     args = parser.parse_args()
+
     counts = Counter()
     skipped = 0
     try:
         with open(args.logfile, encoding="utf-8-sig") as f:
             for line in f:
-                match = re.match(r"(\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}) ([A-Z]+)\s+(.*)", line.strip())
-                if match:
-                    timestamp = match.group(1)
-                    level = match.group(2)
-                    message = match.group(3)
-                    if args.level and level != args.level:
-                        continue
-                    if args.search and args.search.lower() not in message.lower():
+                parsed = parse_line(line)
+                if parsed:
+                    timestamp, level, message = parsed
+                    if not passes_filters(level, message, args.level, args.search):
                         continue
                     counts[level] += 1
                     if not args.stats:
@@ -67,6 +82,7 @@ def main():
 
     if skipped:
         print(f"Skipped {skipped} line(s) that didn't match the log format.")
+
 
 if __name__ == "__main__":
     main()
