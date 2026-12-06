@@ -56,7 +56,7 @@ def main():
             for line in f:
                 parsed = parse_line(line)
                 if parsed:
-                    timestamp, level, message = parsed
+                    _, level, message = parsed
                     if not passes_filters(level, message, args.level, args.search):
                         continue
                     counts[level] += 1
