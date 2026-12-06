@@ -16,7 +16,7 @@ def parse_line(line):
 
 
 def passes_filters(level, message, level_filter=None, search=None):
-    #"Return True if a log entry should be shown, False if it should be skipped
+    # Return True if a log entry should be shown, False if it should be skipped.
     if level_filter and level != level_filter:
         return False
     if search and search.lower() not in message.lower():
