@@ -1,5 +1,6 @@
 import argparse
 import re
+from collections import Counter
 
 def main(): 
     parser = argparse.ArgumentParser(
@@ -19,8 +20,16 @@ def main():
         "--search",
         help = "Only show lines whose message contains this text."
     )
+
+    parser.add_argument(
+        "--stats",
+        action = "store_true",
+        help = "Show a summary of how many lines there are per level."
+    )
+
     args = parser.parse_args()
     print(f"You want to parse: {args.logfile}")
+    counts = Counter()
     with open(args.logfile) as f:
         for line in f:
             match = re.match(r"(\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}) ([A-Z]+)\s+(.*)", line.strip())
@@ -32,8 +41,15 @@ def main():
                     continue
                 if args.search and args.search.lower() not in message.lower():
                     continue
-                print(f"Level: {level} | Message: {message}")
+                counts[level] += 1
+                if not args.stats:
+                    print(f"Level: {level} | Message: {message}")
+
+    if args.stats:
+        total = sum(counts.values())
+        print(f"Total lines: {total}")
+        for level, count in counts.most_common():
+            print(f"  {level}: {count}")
 
 if __name__ == "__main__":
-    main() 
-    
+    main()
