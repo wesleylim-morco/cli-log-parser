@@ -45,7 +45,7 @@ python3 log_parser.py LOGFILE [--level LEVEL] [--search TEXT] [--stats]
 
 | Option | What it does |
 |---|---|
-| `--level LEVEL` | Show only lines with this level, e.g. `--level ERROR`. Must be in capitals. |
+| `--level LEVEL` | Show only lines with this level, e.g. `--level ERROR`. Not case-sensitive. |
 | `--search TEXT` | Show only lines whose message contains `TEXT`. Not case-sensitive. |
 | `--stats` | Show a count of lines per level instead of the lines themselves. |
 | `-h`, `--help` | Show the help message. |

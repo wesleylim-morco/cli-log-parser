@@ -14,6 +14,7 @@ def main():
     )
     parser.add_argument(
         "--level",
+        type = str.upper,
         choices = ["DEBUG", "INFO", "WARNING", "ERROR", "CRITICAL"],
         help = "Filter logs by level."
     )
@@ -29,7 +30,6 @@ def main():
     )
 
     args = parser.parse_args()
-    print(f"You want to parse: {args.logfile}")
     counts = Counter()
     skipped = 0
     try:
