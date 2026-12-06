@@ -10,7 +10,11 @@ def main():
         help = "Path to the log file to parse." 
 
     )
-
+    parser.add_argument(
+        "--level",
+        choices = ["DEBUG", "INFO", "WARNING", "ERROR", "CRITICAL"],
+        help = "Filter logs by level."
+    )
     args = parser.parse_args()
     print(f"You want to parse: {args.logfile}")
     with open(args.logfile) as f:
@@ -20,6 +24,8 @@ def main():
                 timestamp = match.group((1))
                 level = match.group((2))
                 message = match.group((3))
+                if args.level and level != args.level:
+                    continue
                 print(f"Level: {level} | Message: {message}")
 
 if __name__ == "__main__":
